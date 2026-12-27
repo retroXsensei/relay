@@ -1,0 +1,7 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+# The key that signs your APK. Back it up: without it, an update needs an uninstall first.
+keystore.properties
+*.jks

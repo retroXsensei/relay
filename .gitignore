@@ -1,0 +1,51 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+keystore.properties
+secrets.*
+
+# Dependencies, build outputs & release bundles
+node_modules/
+client/dist/
+dist/
+build/
+.vite/
+out/
+*.zip
+*.tar.gz
+
+# Relay runtime state, telemetry, logs & worktrees
+data.json
+data.json.*
+metrics.json
+metrics.json.*
+logs/
+*.log
+.relay-worktrees/
+
+# Tauri desktop build outputs
+desktop/src-tauri/target/
+desktop/src-tauri/gen/
+
+# Android Gradle, build & signing artifacts
+android/.gradle/
+android/.kotlin/
+android/app/build/
+android/build/
+android/local.properties
+android/keystore.properties
+android/**/*.jks
+android/**/*.keystore
+
+# OS & temporary debug junk
+.DS_Store
+Thumbs.db
+tmp_*
+scratch_*

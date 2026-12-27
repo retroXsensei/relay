@@ -1,0 +1,14 @@
+{
+  "name": "relay-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "icons": "node scripts/icons.mjs",
+    "dev": "node scripts/build.mjs dev",
+    "build": "node scripts/build.mjs build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.1"
+  }
+}

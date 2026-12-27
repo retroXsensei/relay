@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Relay on a Tailscale address (http://100.x.y.z:4321) is plain HTTP inside an encrypted tunnel. This file cannot express
+  an address range, so cleartext is open here and narrowed in code: HostUrl.kt accepts http:// only for Tailscale and
+  private addresses, redirects are off, and the WebView blocks every request that does not go to the chosen host.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">ts.net</domain>
+    </domain-config>
+</network-security-config>

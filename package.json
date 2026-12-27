@@ -1,0 +1,23 @@
+{
+  "name": "relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local queue runner for Claude Code, Antigravity and shell steps",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "launch": "node server/launch.mjs",
+    "setup": "npm ci --ignore-scripts && npm --prefix client ci",
+    "build": "npm --prefix client run build",
+    "desktop:dev": "npm --prefix desktop run dev",
+    "desktop:build": "npm --prefix desktop run build",
+    "test": "node --test --test-concurrency=4 \"test/*.test.mjs\""
+  },
+  "dependencies": {
+    "node-pty": "1.1.0",
+    "ws": "^8.23.4"
+  }
+}
